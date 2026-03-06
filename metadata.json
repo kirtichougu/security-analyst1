@@ -1,0 +1,5 @@
+{
+  "name": "Tier 1 SOC Alert Monitoring & Phishing Detection System",
+  "description": "A comprehensive SOC analyst simulation project for triaging alerts, investigating phishing emails, and managing incident tickets.",
+  "requestFramePermissions": []
+}
